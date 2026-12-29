@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Arial,sans-serif" fill="#222338">
+<defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dy="14" stdDeviation="19" flood-color="#111130" flood-opacity=".17"/></filter></defs>
+<rect width="760" height="500" fill="#f4dfc9"/>
+<g filter="url(#shadow)">
+
+<clipPath id="screen"><rect x="64" y="55" width="632" height="390" rx="18"/></clipPath>
+<g clip-path="url(#screen)">
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f2a879"/><stop offset="1" stop-color="#fff2ba"/></linearGradient>
+<rect x="64" y="55" width="632" height="390" fill="#fff8e9"/>
+<rect x="64" y="125" width="632" height="305" fill="url(#sky)"/>
+<circle cx="511" cy="237" r="75" fill="#fff5ca"/>
+<path fill="#d68761" d="M64 252 214 191 274 221 301 213 420 277 509 251 580 219 609 225 696 170v245H64Z"/>
+<path fill="#b45d40" d="M64 196 185 261 258 276 417 317 576 255 604 258 696 223v198H64Z"/>
+<path fill="#7f4640" d="M64 221 183 276 312 329 420 352 585 292 610 289 696 255v180H64Z"/>
+<path fill="#f7c797" d="M64 323h632v129H64z"/>
+<path fill="#ffe8ba" d="m410 323 159 3-92 7 85 4-129 8 70 4-122 8 56-12-73-7 107-8z"/>
+<path fill="#344342" d="m696 270-108 50-77 21 123 18 62 4zM64 248l185 86 124 44-309 45Z"/>
+<path fill="#1e3030" d="m64 304 120 60 240 54 272-74v120H64Z"/>
+<text x="95" y="103" font-family="Georgia" font-style="italic" font-size="36" fill="#563321">Wander</text>
+<text x="352" y="97" font-size="14">Explore　　　 Trips　　　 Favorites</text>
+<path d="M635 86h24m-24 7h24m-24 7h24" stroke="#422919" stroke-width="2"/>
+<g fill="white" font-family="Georgia" font-size="52"><text x="105" y="209">Find your</text><text x="105" y="266" font-style="italic">next escape.</text></g>
+<rect x="103" y="352" width="554" height="57" rx="29" fill="#fffefa"/>
+<text x="132" y="387" font-size="17">Where to?</text>
+<rect x="502" y="359" width="147" height="43" rx="22" fill="#a94624"/>
+<text x="543" y="386" font-size="16" fill="white">Search →</text>
+</g>
+</g></svg>

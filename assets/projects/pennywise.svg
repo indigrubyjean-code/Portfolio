@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Arial,sans-serif" fill="#222338">
+<defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dy="14" stdDeviation="19" flood-color="#111130" flood-opacity=".17"/></filter></defs>
+<rect width="760" height="500" fill="#d6e8df"/>
+<g filter="url(#shadow)">
+
+<rect x="64" y="55" width="632" height="390" rx="18" fill="#153f38"/>
+<circle cx="107" cy="91" r="14" fill="#d9f49a"/><path d="m100 97 8-14m-2 16 8-14" stroke="#153f38" stroke-width="3"/>
+<text x="131" y="98" font-size="22" fill="#fff">Pennywise</text>
+<text x="421" y="94" font-size="13" fill="#eaf6f4">Dashboard　　 Accounts　　 Bills</text>
+<g fill="#fcfff8">
+<text x="100" y="158" font-size="15">Total balance</text>
+<text x="98" y="207" font-size="46">$12,840.00</text>
+<rect x="99" y="243" width="327" height="1" opacity=".2"/>
+<rect x="99" y="298" width="327" height="1" opacity=".2"/>
+<rect x="99" y="353" width="327" height="1" opacity=".2"/>
+<text x="97" y="393" font-size="14" opacity=".7">Jan　　 Feb　　 Mar　　 Apr　　 May　　 Jun</text>
+</g>
+<path d="M100 345q24-24 52-24c40 0 29-49 71-29s45 51 82 13 56 12 114-57" fill="none" stroke-width="5" stroke="#d9f49a"/>
+<circle cx="419" cy="248" r="7" fill="#d9f49a"/>
+<rect x="455" y="133" width="209" height="273" rx="16" fill="#f7f8ee"/>
+<text x="477" y="173" font-size="19">Expenses</text>
+<g stroke-width="23" fill="none" transform="rotate(-90 559 266)">
+<circle cx="559" cy="266" r="58" stroke="#d6e4b6"/>
+<circle cx="559" cy="266" r="58" stroke="#72b6a0" stroke-dasharray="252 400"/>
+<circle cx="559" cy="266" r="58" stroke="#26564c" stroke-dasharray="153 400"/>
+</g>
+<text x="525" y="273" font-size="21">$2,415</text>
+<text x="499" y="370" font-size="14">Monthly summary</text>
+</g></svg>
